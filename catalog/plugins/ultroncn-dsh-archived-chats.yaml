@@ -18,14 +18,14 @@ source:
   repository: https://github.com/Ultroncn/dsh-archived-chats
   repositoryNodeId: R_kgDOT5pXsw
   subpath: null
-  commit: df397a6efae345e12138cb12a1f14c8df65e609b
+  commit: edd0d6f1885b6cd6308865f126e8ceff95175dac
 creator:
   github: Ultroncn
 package:
   ecosystem: npm
   name: dsh-archived-chats
-  version: 2.0.6
-  integrity: sha512-UlK2FdiqzXHR0PeDUd480DoqI4yAe6adpvTK8QoYIsesz7aVAj3dt1iegTZyMjTK6ARNeOLQ3gdUofxjuXsOrQ==
+  version: 2.0.8
+  integrity: sha512-MB8Xr7v08rQ3PJE2T0YWp9w9C+M6jYlXW3VuZ6XNpuwMLGuiof99PnWdfonx04UtLJZMOPZzhD0trvTdNbAjFA==
 dsh:
   profiles:
     - web
@@ -35,12 +35,12 @@ license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: 2026-11-18T19:57:01.000Z
+  checkedAt: 2026-11-30T06:31:12.000Z
   repositoryIdentity: resolved
   smokeTest: null
 popularity:
   starsPolicy: exact-repository
-  stars: 30
+  stars: 32
 provenance:
   discussion: null
   comment: null
