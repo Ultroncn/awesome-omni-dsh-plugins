@@ -19,14 +19,14 @@ source:
   repository: https://github.com/Ultroncn/dsh-liquid-glass
   repositoryNodeId: R_kgDOT5p4Aw
   subpath: null
-  commit: b3a2cabd6082685ed830d9bf3ce1190c1957e749
+  commit: 048bea971cf978ef453e663f9d6f15c0baf8de39
 creator:
   github: Ultroncn
 package:
   ecosystem: npm
   name: dsh-liquid-glass
-  version: 0.5.0
-  integrity: sha512-ltL3emb1cx+tBOLfJJF7V5UccwSQDqcVBWi0113K2J9x4vgQDzCvRQcqC0fz2wnuYYvBGarqZxV3A7CS/55yfg==
+  version: 0.7.1
+  integrity: sha512-Ql7aY8fyev/DMO1A7U0qs5f1zR+aFzrChu1JIGFYBEt01f29juWDbMZw1A6hIIgsQTwF52sLNw3raQLgMvvNtw==
 dsh:
   profiles:
     - web
@@ -36,7 +36,7 @@ license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: 2026-11-18T19:36:40.000Z
+  checkedAt: 2026-11-30T06:31:12.000Z
   repositoryIdentity: resolved
   smokeTest: null
 popularity:
